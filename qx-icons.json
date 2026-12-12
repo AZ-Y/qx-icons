@@ -3,6 +3,10 @@
   "description": "QX 图标生成器自动维护",
   "icons": [
     {
+      "name": "jd",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jd.png"
+    },
+    {
       "name": "qx-icon-144",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/qx-icon-144-144.png"
     }
