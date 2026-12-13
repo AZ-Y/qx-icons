@@ -3,6 +3,10 @@
   "description": "QX 图标生成器自动维护",
   "icons": [
     {
+      "name": "广汽传祺",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/%E5%B9%BF%E6%B1%BD%E4%BC%A0%E7%A5%BA.png"
+    },
+    {
       "name": "bjy",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/bjy.png"
     },
