@@ -121,6 +121,10 @@
     {
       "name": "boxjs",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/boxjs.png"
+    },
+    {
+      "name": "signstatus",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/signstatus.png"
     }
   ]
 }
