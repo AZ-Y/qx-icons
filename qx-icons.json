@@ -165,6 +165,10 @@
     {
       "name": "wxcard",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wxcard.png"
+    },
+    {
+      "name": "ymxk",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/ymxk.png"
     }
   ]
 }
