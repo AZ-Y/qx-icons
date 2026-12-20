@@ -1,166 +1,170 @@
 {
- "name": "我的 QX 图标",
- "description": "QX 图标生成器自动维护",
- "icons": [
-  {
-   "name": "广汽传祺",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/%E5%B9%BF%E6%B1%BD%E4%BC%A0%E7%A5%BA.png"
-  },
-  {
-   "name": "bzl",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/bzl.png"
-  },
-  {
-   "name": "fmy",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/fmy.png"
-  },
-  {
-   "name": "gjjy",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/gjjy.png"
-  },
-  {
-   "name": "gqcq",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/gqcq.png"
-  },
-  {
-   "name": "gqsh",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/gqsh.png"
-  },
-  {
-   "name": "hq",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/hq.png"
-  },
-  {
-   "name": "jd",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jd.png"
-  },
-  {
-   "name": "jh",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jh.png"
-  },
-  {
-   "name": "jl",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jl.png"
-  },
-  {
-   "name": "jlc",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jlc.png"
-  },
-  {
-   "name": "lccd",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/lccd.png"
-  },
-  {
-   "name": "mnls",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/mnls.png"
-  },
-  {
-   "name": "rb",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/rb.png"
-  },
-  {
-   "name": "tl",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/tl.png"
-  },
-  {
-   "name": "ttzl",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/ttzl.png"
-  },
-  {
-   "name": "wapj",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wapj.png"
-  },
-  {
-   "name": "wmbwc",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wmbwc.png"
-  },
-  {
-   "name": "WorkBuddy",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/WorkBuddy.png"
-  },
-  {
-   "name": "wps",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wps.png"
-  },
-  {
-   "name": "xxcd",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/xxcd.png"
-  },
-  {
-   "name": "yd",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/yd.png"
-  },
-  {
-   "name": "zgrb",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/zgrb.png"
-  },
-  {
-   "name": "zeekr",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/zeekr.png"
-  },
-  {
-   "name": "bosideng",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/bosideng.png"
-  },
-  {
-   "name": "baijingyu",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/baijingyu.png"
-  },
-  {
-   "name": "derucci",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/derucci.png"
-  },
-  {
-   "name": "txsp",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/txsp.png"
-  },
-  {
-   "name": "xmly",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/xmly.png"
-  },
-  {
-   "name": "boxjs",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/boxjs.png"
-  },
-  {
-   "name": "signstatus",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/signstatus.png"
-  },
-  {
-   "name": "laifen",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/laifen.png"
-  },
-  {
-   "name": "sfexpress",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/sfexpress.png"
-  },
-  {
-   "name": "amap",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/amap.png"
-  },
-  {
-   "name": "hellobike",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/hellobike.png"
-  },
-  {
-   "name": "ikang",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/ikang.png"
-  },
-  {
-   "name": "wedome",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wedome.png"
-  },
-  {
-   "name": "cmcc",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/cmcc.png"
-  },
-  {
-   "name": "midea",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/midea.png"
-  },
-  {
-   "name": "pdddk",
-   "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/pdddk.png"
-  }
- ]
+  "name": "我的 QX 图标",
+  "description": "QX 图标生成器自动维护",
+  "icons": [
+    {
+      "name": "广汽传祺",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/%E5%B9%BF%E6%B1%BD%E4%BC%A0%E7%A5%BA.png"
+    },
+    {
+      "name": "bzl",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/bzl.png"
+    },
+    {
+      "name": "fmy",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/fmy.png"
+    },
+    {
+      "name": "gjjy",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/gjjy.png"
+    },
+    {
+      "name": "gqcq",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/gqcq.png"
+    },
+    {
+      "name": "gqsh",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/gqsh.png"
+    },
+    {
+      "name": "hq",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/hq.png"
+    },
+    {
+      "name": "jd",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jd.png"
+    },
+    {
+      "name": "jh",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jh.png"
+    },
+    {
+      "name": "jl",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jl.png"
+    },
+    {
+      "name": "jlc",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jlc.png"
+    },
+    {
+      "name": "lccd",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/lccd.png"
+    },
+    {
+      "name": "mnls",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/mnls.png"
+    },
+    {
+      "name": "rb",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/rb.png"
+    },
+    {
+      "name": "tl",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/tl.png"
+    },
+    {
+      "name": "ttzl",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/ttzl.png"
+    },
+    {
+      "name": "wapj",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wapj.png"
+    },
+    {
+      "name": "wmbwc",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wmbwc.png"
+    },
+    {
+      "name": "WorkBuddy",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/WorkBuddy.png"
+    },
+    {
+      "name": "wps",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wps.png"
+    },
+    {
+      "name": "xxcd",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/xxcd.png"
+    },
+    {
+      "name": "yd",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/yd.png"
+    },
+    {
+      "name": "zgrb",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/zgrb.png"
+    },
+    {
+      "name": "zeekr",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/zeekr.png"
+    },
+    {
+      "name": "bosideng",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/bosideng.png"
+    },
+    {
+      "name": "baijingyu",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/baijingyu.png"
+    },
+    {
+      "name": "derucci",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/derucci.png"
+    },
+    {
+      "name": "txsp",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/txsp.png"
+    },
+    {
+      "name": "xmly",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/xmly.png"
+    },
+    {
+      "name": "boxjs",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/boxjs.png"
+    },
+    {
+      "name": "signstatus",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/signstatus.png"
+    },
+    {
+      "name": "laifen",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/laifen.png"
+    },
+    {
+      "name": "sfexpress",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/sfexpress.png"
+    },
+    {
+      "name": "amap",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/amap.png"
+    },
+    {
+      "name": "hellobike",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/hellobike.png"
+    },
+    {
+      "name": "ikang",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/ikang.png"
+    },
+    {
+      "name": "wedome",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wedome.png"
+    },
+    {
+      "name": "cmcc",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/cmcc.png"
+    },
+    {
+      "name": "midea",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/midea.png"
+    },
+    {
+      "name": "pdddk",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/pdddk.png"
+    },
+    {
+      "name": "wxcard",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wxcard.png"
+    }
+  ]
 }
