@@ -125,6 +125,34 @@
     {
       "name": "signstatus",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/signstatus.png"
+    },
+    {
+      "name": "laifen",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/laifen.png"
+    },
+    {
+      "name": "sfexpress",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/sfexpress.png"
+    },
+    {
+      "name": "amap",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/amap.png"
+    },
+    {
+      "name": "hellobike",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/hellobike.png"
+    },
+    {
+      "name": "ikang",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/ikang.png"
+    },
+    {
+      "name": "wedome",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/wedome.png"
+    },
+    {
+      "name": "cmcc",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/cmcc.png"
     }
   ]
 }
