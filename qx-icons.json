@@ -193,6 +193,10 @@
     {
       "name": "etc",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/etc.png"
+    },
+    {
+      "name":"jzz",
+      "url":"https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jzz.png"
     }
   ]
 }
