@@ -191,11 +191,11 @@
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/etc.png"
     },
     {
-      "name":"jzz",
-      "url":"https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jzz.png"
+      "name": "jzz",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jzz.png"
     },
     {
-      "name":"bjyh",
+      "name": "bjyh",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/bjyh.png"
     },
     {
@@ -205,6 +205,10 @@
     {
       "name": "jjz",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jjz.png"
+    },
+    {
+      "name": "捷停车",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jtc.png"
     }
   ]
 }
