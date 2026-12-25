@@ -213,6 +213,10 @@
     {
       "name": "camscanner",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/camscanner.png"
+    },
+    {
+      "name": "zeeho",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/zeeho.png"
     }
   ]
 }
