@@ -209,6 +209,10 @@
     {
       "name": "捷停车",
       "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/jtc.png"
+    },
+    {
+      "name": "camscanner",
+      "url": "https://raw.githubusercontent.com/AZ-Y/qx-icons/main/icons/camscanner.png"
     }
   ]
 }
